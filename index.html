@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Penggunaan Bahan Baku Terbaharukan</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #d4ed91, #a8e063);
+      text-align: center;
+      padding: 50px;
+      color: #2e4d2e;
+    }
+    h1 {
+      color: #2e4d2e;
+    }
+    .sticker {
+      font-size: 80px;
+      margin: 20px;
+    }
+    .buttons {
+      margin-top: 30px;
+    }
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin: 10px;
+      transition: all 0.3s ease;
+    }
+    #yesBtn {
+      background-color: #4CAF50;
+      color: white;
+    }
+    #noBtn {
+      background-color: #FFD700;
+      color: #2e4d2e;
+      position: relative;
+    }
+    #message {
+      margin-top: 30px;
+      font-size: 22px;
+      font-weight: bold;
+      color: #2e4d2e;
+    }
+  </style>
+</head>
+<body>
+  <h1>🌱 Penggunaan Bahan Baku Terbaharukan 🌱</h1>
+  <div class="sticker">🌿🍃🌻</div>
+  <p>Apakah kamu mendukung penggunaan bahan baku terbaharukan?</p>
+  
+  <div class="buttons">
+    <button id="yesBtn">Mau</button>
+    <button id="noBtn">Tidak</button>
+  </div>
+  
+  <div id="message"></div>
+  
+  <script>
+    const yesBtn = document.getElementById("yesBtn");
+    const noBtn = document.getElementById("noBtn");
+    const message = document.getElementById("message");
+
+    yesBtn.addEventListener("click", () => {
+      message.textContent = "Hebat! 🌟 Dengan menggunakan bahan baku terbaharukan, kita menjaga bumi tetap lestari!";
+    });
+
+    noBtn.addEventListener("mouseover", () => {
+      const x = Math.floor(Math.random() * 300) - 150;
+      const y = Math.floor(Math.random() * 200) - 100;
+      noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    });
+  </script>
+</body>
+</html>
